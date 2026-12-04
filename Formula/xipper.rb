@@ -1,8 +1,8 @@
 class Xipper < Formula
   desc "Archiver for ZIP, 7z, tar, RAR and XIZ, with encryption, signatures and repair"
   homepage "https://github.com/nicolorisitano82/xipper"
-  url "https://github.com/nicolorisitano82/xipper/archive/refs/tags/v3.5.1.tar.gz"
-  sha256 "51bde723d2d71cc40669ad3e3be8062aa78eed17995d2bd6371fdc6a43befbae"
+  url "https://github.com/nicolorisitano82/xipper/archive/refs/tags/v3.5.2.tar.gz"
+  sha256 "797ea97ad566bf3081b0a04e37457c04c21c5dd1627cfa24a15516c04d720cf2"
   license "MIT"
   head "https://github.com/nicolorisitano82/xipper.git", branch: "main"
 
