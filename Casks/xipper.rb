@@ -1,6 +1,6 @@
 cask "xipper" do
-  version "3.7.0"
-  sha256 "8b9d60444a53a6b66170b065094f086b4f36c9dab26df1c952193e8510c89a5f"
+  version "3.8.0"
+  sha256 "9ca8e61b62048f82b61c143406cd84fea29116781e35a61af008a52615f48f2a"
 
   url "https://github.com/nicolorisitano82/xipper/releases/download/v#{version}/Xipper-#{version}.dmg"
   name "Xipper"
